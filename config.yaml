@@ -1,0 +1,19 @@
+capture:
+  mode: region
+  window_title: ""
+  region: [0, 0, 800, 600]
+  fps: 30
+
+vision:
+  templates_dir: assets/templates
+  default_threshold: 0.85
+
+input:
+  backend: pydirectinput
+  failsafe: true
+  click_delay_ms: 100
+
+engine:
+  strategy: example
+  preview_fps: 30
+  action_cooldown_ms: 500
